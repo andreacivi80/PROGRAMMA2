@@ -1,6 +1,6 @@
 {
-  "version": "1.9.510",
-  "build": "1.9.510",
+  "version": "1.9.514",
+  "build": "1.9.514",
   "backendRequired": "1.9.447",
   "gatewayRequired": "1.9.244",
   "capabilities": {
@@ -326,9 +326,9 @@
   "published": false,
   "publishable": false,
   "releaseGo": false,
-  "sourceCreatedAt": "2026-12-14T20:48:28.374Z",
-  "parentFrontendVersion": "1.9.506",
-  "parentFrontendCommit": "b51b3ac42c662ffeda8f972ee1122c4bfafaa545",
+  "sourceCreatedAt": "2026-12-15T00:34:50.333Z",
+  "parentFrontendVersion": "1.9.510",
+  "parentFrontendCommit": "3072e0ded5460e02cef153b4bcbdaf996abd5730",
   "qualification": {
     "state": "443_SOURCE_ONLY_PENDING_REAL_HOST_AND_PUBLIC_PROOFS",
     "endpointQualified": false,
